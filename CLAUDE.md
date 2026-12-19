@@ -8,10 +8,14 @@
 
 Cada usuario guarda en `data/users/<id>/` (privado):
 
-- `lists/cuentas/<id>`: `{nombre, tipo, saldo, fs, ts}`. `fs` = fecha del saldo; solo cuentan movimientos posteriores.
-- `lists/deudas/<id>`: `{nombre, tipo, saldo, fs, ts, tasa, min, dia}`.
-- `lists/metas/<id>`: `{nombre, objetivo, inicial, limite}`.
-- `lists/movs/<id>`: `{tipo: ingreso|gasto|pago|ahorro, monto, fecha, cat, cuenta, deuda, meta, nota, ts}`.
-- `ajustes`: `{moneda, extra, metodo: ava|bola}`.
+- `lists/cuentas/<id>`: `{nombre, tipo, saldo, mon, fs, ts, apartado}`. `fs` = fecha del saldo; solo cuentan movimientos posteriores. `apartado: 'si'` o tipo `Propiedad` la excluyen del dinero libre.
+- `lists/deudas/<id>`: `{nombre, tipo, saldo, mon, fs, ts, tasa, min, dia, contado}`. `contado: 'si'` = tarjeta que se paga completa; no entra al plan de deudas.
+- `lists/metas/<id>`: `{nombre, objetivo, inicial, limite, cta}`. Con `cta`, el avance es el saldo de esa cuenta y no se suma otra vez al haber.
+- `lists/movs/<id>`: `{tipo: ingreso|gasto|pago|ahorro, monto, mon, fecha, cat, cuenta, deuda, meta, nota, ts}`. `cuenta: 'd:<id de deuda>'` = gasto hecho con esa tarjeta.
+- `lists/plan/<id>`: `{nombre, tipo: ingreso|gasto, frec: mes|unico, monto, mon, dia, desde, hasta, fecha, hecho, deuda}`. Alimenta la proyección.
+- `lists/cortes/<id>`: `{fecha, monto, cats}`. Cortes de tarjeta en moneda principal, sin tasa cero; `cats` es `{categoría: monto}`.
+- `ajustes`: `{moneda, mon2, tc, colchon, tope, corte, extra, planDesde, metodo: ava|bola}`. `tc` = unidades de `mon2` por 1 de `moneda`.
+
+Un ítem sin `mon` usa la moneda principal. No guardar datos financieros reales en el repositorio.
 
 Los ítems de ejemplo llevan `demo: true`. No cambiar nombres de claves ni ids sin migrar los datos guardados.

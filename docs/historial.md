@@ -19,6 +19,12 @@ Resumen de la conversación en el proyecto "finanzasPersonales" de claude.ai, pa
    - Datos guardados en la base privada de la cuenta de cada usuario (capacidades `db` y `user`). Fuera de Claude usa `localStorage`.
 2. Se subió el código a GitHub en la rama `app-inicial` (PR #1) con `README.md` y `CLAUDE.md`.
 
+3. Segunda sesión, en VS Code (19 dic 2026):
+   - Pestaña **Plan** con pagos e ingresos mensuales y fechas únicas, que alimentan una proyección a 12 meses.
+   - El Resumen abre con una tabla paso a paso: qué entra, qué sale, cuánto queda y cuál es el punto más bajo.
+   - Segunda moneda con tipo de cambio, tarjetas de contado con tope por corte, colchón y cuentas apartadas.
+   - Curva de deudas en el tiempo y mes de inicio de los abonos extra.
+
 ## Decisiones y temas abiertos
 
 - **Compartir con la esposa**: hoy cada persona guarda sus datos por separado; si comparten el artifact, ella ve su app vacía. Pendiente decidir si se cambia a finanzas del hogar compartidas (ambos ven y editan lo mismo). Eso implica mover los datos de `data/users/<id>/` a una ruta compartida con reglas de acceso, y migrar lo ya guardado.
@@ -27,7 +33,6 @@ Resumen de la conversación en el proyecto "finanzasPersonales" de claude.ai, pa
 
 ## Ideas sugeridas para seguir
 
-- Gastos recurrentes que se repitan cada mes.
 - Finanzas compartidas del hogar.
 - Presupuesto por categoría con alerta al pasarse.
 - Skill para registrar gastos escribiendo en lenguaje natural.

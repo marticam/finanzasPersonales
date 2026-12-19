@@ -6,6 +6,10 @@ Versión en uso: [Mis finanzas](https://claude.ai/artifact/WCAPsL3aHj8A2VgBbSpBW
 
 ## Qué hace
 
+- **Paso a paso**: tabla con lo que entra, lo que sale y cuánto queda después de cada pago grande.
+- **Proyección**: gráfico del dinero libre a 12 meses según los pagos e ingresos de la pestaña Plan.
+- **Dos monedas**: cada cuenta, deuda y movimiento puede ir en la principal o en la segunda, con tipo de cambio.
+- **Tarjetas**: gasto por corte contra un tope, con aviso al acercarse.
 - **Patrimonio neto**: haber (cuentas + ahorro en metas) menos deber (saldo de deudas).
 - **Resumen mensual**: ingresos, gastos, pagos a deudas, ahorro y lo que queda; gastos por categoría y próximos pagos.
 - **Deudas**: saldo, tasa anual, pago mínimo y día de pago. Cada pago registrado baja el saldo.
